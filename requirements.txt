@@ -1,0 +1,9 @@
+pandas==2.3.3
+numpy==2.3.4
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.10.7
+seaborn==0.13.2
+lime==0.2.0.1
+shap==0.51.0
+jupyter

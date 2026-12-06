@@ -1,0 +1,16 @@
+# Données ACSIncome et documentation (fournies sur Moodle, non versionnées)
+Dataset/
+
+# Sujets et documents PDF
+*.pdf
+
+# Anciennes versions du notebook
+*sauvegarde*.ipynb
+
+# Fichier intermédiaire régénéré par le notebook
+figures_rapport/donnees_figures.pkl
+
+# Python, Jupyter et éditeur
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
